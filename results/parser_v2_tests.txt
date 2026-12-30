@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/dinzi/ros2-inspection-station/host
+plugins: cov-4.1.0, colcon-core-0.21.3
+collecting ... collected 12 items
+
+test_protocol_v2.py::test_build_read_command PASSED                      [  8%]
+test_protocol_v2.py::test_valid_frame_and_psychrometrics PASSED          [ 16%]
+test_protocol_v2.py::test_ignore_boot_noise PASSED                       [ 25%]
+test_protocol_v2.py::test_ignore_old_id PASSED                           [ 33%]
+test_protocol_v2.py::test_incomplete_data_ignored PASSED                 [ 41%]
+test_protocol_v2.py::test_bad_crc_rejected PASSED                        [ 50%]
+test_protocol_v2.py::test_invalid_frames[DATA,7,4,25.00,50.00,120,10,1,0,41232,120] PASSED [ 58%]
+test_protocol_v2.py::test_invalid_frames[DATA,7,4,nan,50.00,120,10,1,0,41232,120*A9] PASSED [ 66%]
+test_protocol_v2.py::test_invalid_frames[DATA,7,4,25.00,105.00,120,10,1,0,41232,120*C2] PASSED [ 75%]
+test_protocol_v2.py::test_invalid_frames[DATA,7,4,25.00,50.00,6000,10,1,0,41232,120*9A] PASSED [ 83%]
+test_protocol_v2.py::test_invalid_frames[ERROR,7,SENSOR_INVALID,2,0,120*1B] PASSED [ 91%]
+test_protocol_v2.py::test_math_edge_cases PASSED                         [100%]
+
+============================== 12 passed in 0.02s ==============================

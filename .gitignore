@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+*.bin
+*.elf
+*.map
+results/missions_v1_backup.csv
+.vscode/
+*~
